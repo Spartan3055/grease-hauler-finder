@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>FOG File lists and tools</title>
+    <link>https://spartan3055.github.io/grease-hauler-finder/</link>
+    <description>Official-list copies of certified or registered grease haulers, plus a free pump-out reminder and manifest log.</description>
+    <language>en-us</language>
+    <atom:link href="https://spartan3055.github.io/grease-hauler-finder/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Certified grease haulers in Tampa, FL (city list, revised 09/02/25) | FOG File</title>
+      <link>https://spartan3055.github.io/grease-hauler-finder/tampa/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/grease-hauler-finder/tampa/</guid>
+      <description>Search the City of Tampa’s official registered grease hauler list (revised 09/02/25). 41 companies, the official PDF, and local grease-interceptor rules for restaurants.</description>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 -0800</pubDate>
+    </item>
+    <item>
+      <title>Certified grease haulers in Louisville, KY (MSD list, Sept. 2026) | FOG File</title>
+      <link>https://spartan3055.github.io/grease-hauler-finder/louisville/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/grease-hauler-finder/louisville/</guid>
+      <description>Search Louisville MSD’s official Certified Grease Waste Hauler List (export Sept. 2026). 34 certified haulers, the official PDF, and MSD FOG requirements.</description>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 -0800</pubDate>
+    </item>
+    <item>
+      <title>Permitted grease haulers in Hampton Roads, VA (HRSD list, Oct. 1, 2026) | FOG File</title>
+      <link>https://spartan3055.github.io/grease-hauler-finder/hampton-roads/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/grease-hauler-finder/hampton-roads/</guid>
+      <description>HRSD’s official permitted grease hauler list dated October 1, 2026, covering Virginia Beach, Norfolk, Chesapeake, Newport News, and nearby cities. 27 companies, plus official cleaning rules.</description>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 -0800</pubDate>
+    </item>
+    <item>
+      <title>Grease trap cleaning in Virginia Beach, VA — HRSD permitted haulers (Oct. 1, 2026) | FOG File</title>
+      <link>https://spartan3055.github.io/grease-hauler-finder/virginia-beach/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/grease-hauler-finder/virginia-beach/</guid>
+      <description>Find HRSD permitted grease haulers for Virginia Beach commercial kitchens. Official list dated October 1, 2026, with HRSD’s rules for cleaning larger and outdoor grease-control devices.</description>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 -0800</pubDate>
+    </item>
+    <item>
+      <title>Certified grease haulers in Norfolk, VA — HRSD permitted list (Oct. 1, 2026) | FOG File</title>
+      <link>https://spartan3055.github.io/grease-hauler-finder/norfolk/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/grease-hauler-finder/norfolk/</guid>
+      <description>HRSD’s official permitted grease hauler list (October 1, 2026) for Norfolk, Virginia commercial kitchens, plus official rules for cleaning grease-control devices.</description>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 -0800</pubDate>
+    </item>
+    <item>
+      <title>Certified grease haulers in Chesapeake, VA — HRSD permitted list (Oct. 1, 2026) | FOG File</title>
+      <link>https://spartan3055.github.io/grease-hauler-finder/chesapeake/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/grease-hauler-finder/chesapeake/</guid>
+      <description>HRSD’s official permitted grease hauler list (October 1, 2026) for Chesapeake, Virginia restaurants and commercial kitchens, with official cleaning rules.</description>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 -0800</pubDate>
+    </item>
+    <item>
+      <title>Certified grease haulers in Newport News, VA — HRSD permitted list (Oct. 1, 2026) | FOG File</title>
+      <link>https://spartan3055.github.io/grease-hauler-finder/newport-news/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/grease-hauler-finder/newport-news/</guid>
+      <description>HRSD’s official permitted grease hauler list (October 1, 2026) for Newport News, Virginia commercial kitchens, with official rules for grease-control device cleaning.</description>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 -0800</pubDate>
+    </item>
+    <item>
+      <title>Free grease trap pump-out reminder and manifest log | FOG File</title>
+      <link>https://spartan3055.github.io/grease-hauler-finder/reminder/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/grease-hauler-finder/reminder/</guid>
+      <description>A free browser-based grease trap pump-out reminder and printable manifest log. Data stays in your browser’s local storage. No account required.</description>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 -0800</pubDate>
+    </item>
+  </channel>
+</rss>
